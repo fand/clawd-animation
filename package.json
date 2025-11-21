@@ -1,0 +1,15 @@
+{
+  "name": "@fand/clawd-animation",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "clawd": "./main.js"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types main.ts"
+  },
+  "files": [
+    "main.ts",
+    "README.md"
+  ]
+}
